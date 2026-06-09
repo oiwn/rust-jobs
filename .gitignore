@@ -24,8 +24,11 @@ target
 #.idea/
 
 
-# Added by cargo
-
+# additional
+.env
+.claude/
 /target
-workflows/
-workflows_dcr/
+samples/
+data/
+specs/
+Cargo.lock

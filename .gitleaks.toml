@@ -1,0 +1,14 @@
+title = "rust-jobs gitleaks config"
+
+# Inherit the built-in ruleset; add our own allowlist on top.
+# Note: "allowlist" in gitleaks means "things allowed to pass without
+# flagging" — i.e. paths/regexes/commits we want skipped from scanning.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Paths skipped from secret scanning"
+paths = [
+    '''^\.env$''',
+    '''^target/.*''',
+]

@@ -1,2 +1,4 @@
 # rust-jobs
-Typical workflows for Rust projects.
+
+Collect projects and rockstars.
+
